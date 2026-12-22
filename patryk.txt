@@ -1,2 +1,3 @@
 Hej to ja.
 Druga linia VSCode.
+Tutaj zmiana na koncie głównym.
